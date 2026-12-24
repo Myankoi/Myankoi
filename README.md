@@ -2,8 +2,6 @@
 
 ### Ramadian Ramadhan
 
-<sub><i>"oh, someone actually opened my github profile."</i></sub>
-
 Jakarta, ID &nbsp;·&nbsp; Software Developer
 
 Mostly working on backend services, mobile apps, and the occasional desktop tool.
@@ -16,6 +14,7 @@ Mostly working on backend services, mobile apps, and the occasional desktop tool
 </p>
 
 <br clear="right" />
+<p align="right"><sub><i>"oh, someone actually opened my github profile."</i></sub></p>
 
 ---
 
@@ -46,7 +45,7 @@ Mostly working on backend services, mobile apps, and the occasional desktop tool
 </p>
 
 <p>
-  <img src="https://raw.githubusercontent.com/Myankoi/Myankoi/output/activity-graph.svg" width="100%" alt="Myankoi GitHub Activity Graph" />
+  <img height="185" src="https://streak-stats.demolab.com?user=Myankoi&background=171817&border=323332&stroke=323332&ring=b83a2d&fire=b83a2d&currStreakNum=ededed&sideNums=ededed&currStreakLabel=dcc9a9&sideLabels=dcc9a9&dates=8c8981&border_radius=0" alt="Myankoi GitHub Streak Stats" />
 </p>
 
 <details>
