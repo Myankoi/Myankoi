@@ -1,0 +1,35 @@
+name: Update Activity Graph
+
+on:
+  push:
+    paths:
+      - ".github/workflows/activity-graph.yml"
+  schedule:
+    # Runs every 12 hours.
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Activity Graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: ${{ github.repository_owner }}
+          options: bg_color=171817&color=dcc9a9&line=b83a2d&point=f0efea&area=true&area_color=b83a2d&radius=0&hide_border=false&custom_title=Activity
+          output_path: dist/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push activity-graph.svg to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
