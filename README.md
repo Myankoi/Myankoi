@@ -45,7 +45,9 @@ Mostly working on backend services, mobile apps, and the occasional desktop tool
 </p>
 
 <p>
-  <img height="185" src="https://streak-stats.demolab.com?user=Myankoi&background=171817&border=323332&stroke=323332&ring=b83a2d&fire=b83a2d&currStreakNum=ededed&sideNums=ededed&currStreakLabel=dcc9a9&sideLabels=dcc9a9&dates=8c8981&border_radius=0" alt="Myankoi GitHub Streak Stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Myankoi&background=171817&border=323332&stroke=323332&ring=b83a2d&fire=b83a2d&currStreakNum=ededed&sideNums=ededed&currStreakLabel=dcc9a9&sideLabels=dcc9a9&dates=8c8981&border_radius=0" alt="Myankoi GitHub Streak Stats" />
+  &nbsp;&nbsp;
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Myankoi&layout=compact&langs_count=8&bg_color=171817&border_color=323332&title_color=dcc9a9&text_color=ededed&border_radius=0" alt="Most Used Languages" />
 </p>
 
 <details>
