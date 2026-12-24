@@ -58,6 +58,7 @@ Mostly working on backend services, mobile apps, and the occasional desktop tool
 <summary>Latest notes from ramadian.me</summary>
 
 <!-- BLOG-POST-LIST:START -->
+- [Awal Dari LKS](https://ramadian.me/blog/awal-dari-lks)
 <!-- BLOG-POST-LIST:END -->
 
 </details>
